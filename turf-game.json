@@ -1,7 +1,7 @@
 {
   "format": "turf-game@2",
   "id": "relic-run",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "author": "Turf 本机创作者",
   "description": "两名探险者在 5×5 遗迹棋盘中抢夺宝石。独立规则环境与 HTML 舞台，支持 Agent 对战、人类点击行动和回放。",
   "game": {
@@ -16,7 +16,7 @@
     "environment/rules.js": "6a28f1062648465e3e04ecc875c9a3047500567948d3851e16d86ea941e5c40b",
     "stage/game.js": "0b43fa74ad971d039a6f66f6de8c6c9aff0a1cb669065adc85965bb8228acb7e",
     "stage/index.html": "93d6fcc4817abd65aba6956cd6220dffe47d98e63cefaa01cf24ab8269d28680",
-    "stage/stage.css": "e6e92bb24629a9eb3f7020950cacc8aa888390754864a70b03018730c3a2a9e9",
+    "stage/stage.css": "16b9c4621901d77d0182810529b77bbe54137638c919807e8829d217cfe961c9",
     "tests/smoke.js": "607c0464b5c18bc2df74f31e382ef9ffa48398ba30cc573f84b7b54828f846de"
   }
 }
