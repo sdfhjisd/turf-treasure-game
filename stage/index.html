@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>遗迹夺宝 · Relic Run</title><link rel="stylesheet" href="stage.css"></head>
+<body><main class="game">
+  <header><div class="brand"><span class="brand-mark">◈</span><div><small>RELIC RUN / 双人策略游戏</small><h1>遗迹夺宝</h1></div></div><div class="round"><small>探索进度</small><strong id="round">等待开局</strong></div></header>
+  <section class="playfield"><aside class="explorer red"><button id="focus-0" title="查看赤狐的 Agent 过程"><span class="portrait">狐</span><strong>赤狐</strong><small>RED FOX</small></button><div class="score"><strong id="score-0">0</strong><span>宝石积分</span></div><p>先手探险者</p></aside>
+    <div class="board-wrap"><div class="board-label"><span>失落神殿 · 5 × 5</span><span>北 ↑</span></div><div class="board" id="board" role="group" aria-label="遗迹棋盘"></div><p id="status" role="status">等待对局状态…</p></div>
+    <aside class="explorer blue"><button id="focus-1" title="查看青隼的 Agent 过程"><span class="portrait">隼</span><strong>青隼</strong><small>BLUE FALCON</small></button><div class="score"><strong id="score-1">0</strong><span>宝石积分</span></div><p>后手探险者</p></aside></section>
+  <footer><span><i class="gem-mini">◆</i> 小宝石 25 分 · 中央水晶 50 分</span><span id="hint">观看模式 · 等待玩家行动</span></footer>
+</main><script src="game.js"></script></body></html>
